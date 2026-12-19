@@ -8,26 +8,34 @@ import {
   FaReact,
   FaRust,
 } from "react-icons/fa6";
+import {
+  SiTailwindcss,
+  SiNextdotjs,
+  SiTypescript,
+  SiJavascript,
+  SiMongodb,
+  SiPostgresql,
+  SiExpress,
+} from "react-icons/si";
 
 const Tools = () => {
   const tools = [
     { name: "React", icon: <FaReact /> },
-    { name: "Next.js", icon: <FaCode /> },
-    { name: "Tailwind CSS", icon: <FaCode /> },
-    { name: "TypeScript", icon: <FaCode /> },
-    { name: "JavaScript", icon: <FaCode /> },
+    { name: "Next.js", icon: <SiNextdotjs /> },
+    { name: "Tailwind CSS", icon: <SiTailwindcss /> },
+    { name: "TypeScript", icon: <SiTypescript /> },
+    { name: "JavaScript", icon: <SiJavascript /> },
     { name: "Python", icon: <FaPython /> },
     { name: "Rust", icon: <FaRust /> },
     { name: "Go", icon: <FaGolang /> },
     { name: "Node.js", icon: <FaNodeJs /> },
-    { name: "Express.js", icon: <FaCode /> },
-    { name: "MongoDB", icon: <FaCode /> },
-    { name: "PostgreSQL", icon: <FaCode /> },
+    { name: "Express.js", icon: <SiExpress /> },
+    { name: "MongoDB", icon: <SiMongodb /> },
+    { name: "PostgreSQL", icon: <SiPostgresql /> },
     { name: "Docker", icon: <FaDocker /> },
     { name: "Git", icon: <FaGit /> },
     { name: "GitHub", icon: <FaGithub /> },
     { name: "Linux", icon: <FaLinux /> },
-    { name: "VS Code", icon: <FaCode /> },
   ];
   return (
     <section className="flex flex-col px-6 w-full mt-12 gap-4 text-white">
