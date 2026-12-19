@@ -5,7 +5,7 @@ const Hero = () => {
     <>
       <section className="mt-45 text-white px-6">
         {" "}
-        <main className="flex justify-between bg-[#0b0f14] text-white">
+        <main className="flex justify-between items-center bg-[#0b0f14] text-white">
           <div>
             <h1 className="text-5xl font-bold mb-4">
               {" "}
@@ -14,12 +14,7 @@ const Hero = () => {
             <p className="text-xl">I'm a software engineer based in Nigeria.</p>
           </div>
           <div>
-            <Image
-              src="/path/to/your/image.jpg"
-              alt="Grant"
-              width={120}
-              height={120}
-            />
+            <Image src="/avatar.jpg" alt="Grant" width={220} height={220} className="rounded-full object-cover"/>
           </div>
         </main>
         <div className="text-xl flex flex-col gap-2 mt-8 text-center justify-center">
