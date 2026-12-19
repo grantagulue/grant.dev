@@ -1,12 +1,13 @@
-import NavBar from "@/components/shared/NavBar";
+import Hero from "@/components/sections/Hero";
+import Tools from "@/components/sections/Tools";
+import Navbar from "@/components/shared/Navbar";
 
 const Home = () => {
   return (
     <>
-      <NavBar />
-      <main>
-        <div>Hello</div>
-      </main>
+      <Navbar />
+      <Hero />
+      <Tools />
     </>
   );
 };
