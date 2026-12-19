@@ -49,7 +49,9 @@ const Tools = () => {
         {tools.map((tool, index) => (
           <div key={index} className="flex flex-row gap-2 items-center">
             <div className="text-xl">{tool.icon}</div>
-            <h3 className="text-base text-white">{tool.name}</h3>
+            <h3 className="text-base text-[#d6d5d5] hover:text-[#a8a8a8] cursor-default transition-colors duration-500">
+              {tool.name}
+            </h3>
           </div>
         ))}
       </div>

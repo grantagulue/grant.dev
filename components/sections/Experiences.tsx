@@ -28,7 +28,9 @@ const Experiences = () => {
           >
             <h3 className="text-lg">{exp.title}</h3>
             <p className="text-xl text-[#4dc5da] font-medium">{exp.company}</p>
-            <p>{exp.description}</p>
+            <p className="text-base text-[#808080] mt-2">
+              {exp.description}
+            </p>
           </div>
         ))}
       </section>
