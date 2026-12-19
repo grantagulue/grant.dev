@@ -1,18 +1,16 @@
 const Experiences = () => {
   const experiences = [
     {
-      title: "Software Engineer",
-      company: "Tech Company",
+      title: "Software Engineer/QA Engineer",
+      company: "Greensol",
       description:
         "Worked on developing web applications using React and Node.js.",
-      date: "Jan 2020 - Present",
     },
     {
       title: "Frontend Developer",
-      company: "Startup Inc.",
+      company: "Intermen",
       description:
         "Built responsive user interfaces and collaborated with designers.",
-      date: "Jun 2018 - Dec 2019",
     },
   ];
   return (
@@ -22,12 +20,11 @@ const Experiences = () => {
         {experiences.map((exp, index) => (
           <div
             key={index}
-            className="border border-[#4b5c] py-4 px-3 w-fit bg-white"
+            className="border-8 border-[#4dc5da] py-4 px-3 w-fit h-60 bg-white"
           >
-            <h3 className="text-xl font-semibold">{exp.title}</h3>
-            <p className="text-lg text-blue-400">{exp.company}</p>
+            <h3 className="text-lg">{exp.title}</h3>
+            <p className="text-xl text-[#4dc5da] font-medium">{exp.company}</p>
             <p>{exp.description}</p>
-            <p>{exp.date}</p>
           </div>
         ))}
       </section>
