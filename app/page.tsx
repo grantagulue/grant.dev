@@ -1,3 +1,4 @@
+import About from "@/components/sections/About";
 import Experiences from "@/components/sections/Experiences";
 import Hero from "@/components/sections/Hero";
 import Projects from "@/components/sections/Projects";
@@ -12,6 +13,7 @@ const Home = () => {
       <Tools />
       <Projects />
       <Experiences />
+      <About />
     </>
   );
 };

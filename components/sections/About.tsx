@@ -1,13 +1,23 @@
 const About = () => {
   return (
-    <section className="flex flex-col px-6 w-full mt-12 gap-4 text-white">
-      <h1>Do you have a project in mind? Let's talk.</h1>
-      <p>
+    <section className="flex flex-col px-6 w-full mt-12 gap-4 text-white mb-15">
+      <h1 className="text-2xl font-bold">
+        Do you have a project in mind? Let's talk.
+      </h1>
+      <p className="text-lg">
         I can help you build your next dream product from ground up, or help you
-        scale your existing product/project. Feel free to schedule a quick call
+        scale your existing product/project. Feel free to{" "}
+        <a
+          href="https://calendly.com/grantagulue/30min"
+          className="text-[#22c55e]"
+        >
+          schedule a quick call
+        </a>{" "}
         with me or send me an email at{" "}
-        <a href="mailto:hello@grant.dev">hello@grant.dev</a> if you'd like to
-        learn more
+        <a href="mailto:hello@grant.dev" className="text-[#22c55e] underline">
+          hello@grant.dev
+        </a>{" "}
+        if you'd like to learn more
       </p>
     </section>
   );
