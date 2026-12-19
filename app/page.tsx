@@ -1,5 +1,6 @@
 import About from "@/components/sections/About";
 import Experiences from "@/components/sections/Experiences";
+import Footer from "@/components/sections/Footer";
 import Hero from "@/components/sections/Hero";
 import Projects from "@/components/sections/Projects";
 import Tools from "@/components/sections/Tools";
@@ -14,6 +15,7 @@ const Home = () => {
       <Projects />
       <Experiences />
       <About />
+      <Footer />
     </>
   );
 };
