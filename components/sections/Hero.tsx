@@ -7,11 +7,11 @@ const Hero = () => {
         {" "}
         <div className="flex w-full flex-col items-center justify-between gap-8 bg-[#0b0f14] text-white md:flex-row">
           <div>
-            <h1 className="mb-4 font-mono text-4xl font-bold sm:text-5xl">
+            <h1 className="mb-4 font-mono text-4xl font-semibold sm:text-5xl">
               {" "}
-              Hi, I&apos;m <span className="text-[#4dc5da]">Grant</span> 👋{" "}
+              Hi, I&apos;m <span className="text-[#4dc5da]">Grant</span>
             </h1>
-            <p className="text-xl">I&apos;m a software engineer based in Nigeria.</p>
+            <p className="text-2xl">I&apos;m a software engineer based in Nigeria.</p>
           </div>
           <div className="shrink-0">
             <Image
