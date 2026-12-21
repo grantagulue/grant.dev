@@ -6,7 +6,7 @@ const Navbar = () => {
           {" "}
           <span>Open to work</span>{" "}
         </nav>
-        <div className="bg-[#0b0f14] text-white text-3xl py-6 px-6 flex items-center justify-between">
+        <div className="mx-auto flex max-w-7xl items-center justify-between bg-[#0b0f14] px-6 py-6 text-3xl text-white">
           <a href="/" className="text-[#4dc5da] font-semibold cursor-default">
             {"<Grant/>"}
           </a>

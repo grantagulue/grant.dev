@@ -17,14 +17,14 @@ const Experiences = () => {
   ];
   return (
     <>
-      <h2 className="text-3xl font-bold text-white mt-12 mb-6 px-6">
+      <h2 className="mb-6 mt-12 px-6 text-3xl font-bold text-white">
         Experiences
       </h2>
-      <section className="flex px-6 w-full gap-4">
+      <section className="flex w-full flex-col gap-4 px-6 md:flex-row">
         {experiences.map((exp, index) => (
           <div
             key={index}
-            className="border-8 border-[#4dc5da] py-4 px-3 w-fit h-fit bg-white"
+            className="h-fit w-full border-8 border-[#4dc5da] bg-white px-3 py-4 md:w-1/2"
           >
             <h3 className="text-lg">{exp.title}</h3>
             <p className="text-xl text-[#4dc5da] font-medium">{exp.company}</p>

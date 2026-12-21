@@ -33,7 +33,7 @@ export default function ProjectCard({
       href={href}
       target="_blank"
       rel="noreferrer"
-      className="group block outline-none md:even:mt-20"
+      className="group block w-full outline-none md:even:mt-20"
     >
       <div
         className="relative aspect-[16/10] overflow-hidden bg-white p-1
@@ -44,7 +44,7 @@ export default function ProjectCard({
             src={image}
             alt={title}
             fill
-            sizes="(min-width: 768px) 50vw, 100vw"
+            sizes="(min-width: 1280px) 608px, (min-width: 768px) 50vw, 100vw"
             className="object-cover object-top"
           />
 
@@ -64,7 +64,7 @@ export default function ProjectCard({
         </div>
       </div>
 
-      <h3 className="mt-8 text-3xl font-medium md:text-2xl">{title}</h3>
+      <h3 className="mt-8 text-2xl font-medium md:text-3xl">{title}</h3>
       <p className="mt-2 max-w-[14em] text-base text-slate-400 md:text-xl">
         {description}
       </p>
