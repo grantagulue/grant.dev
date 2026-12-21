@@ -3,9 +3,9 @@ import Image from "next/image";
 const Hero = () => {
   return (
     <>
-      <section className="mt-45 px-6 text-white">
+      <section className="mt-45 text-white px-8">
         {" "}
-        <div className="flex flex-col items-center justify-between gap-8 bg-[#0b0f14] text-white md:flex-row">
+        <div className="flex w-full flex-col items-center justify-between gap-8 bg-[#0b0f14] text-white md:flex-row">
           <div>
             <h1 className="mb-4 font-mono text-4xl font-bold sm:text-5xl">
               {" "}
@@ -23,7 +23,7 @@ const Hero = () => {
             />
           </div>
         </div>
-        <div className="text-xl flex flex-col gap-2 mt-8 text-center justify-center">
+        <div className="mx-auto mt-8 flex w-full max-w-175 flex-col justify-center gap-2 text-center text-xl">
           <p className="text-3xl font-semibold mt-4">
             Over <span className="text-[#4dc5da]">the years</span>
           </p>{" "}

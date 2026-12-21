@@ -2,9 +2,9 @@ import ProjectCard, { projects } from "../ui/ProjectCard";
 
 const Projects = () => {
   return (
-    <section className="mt-12 flex w-full flex-col gap-4 px-6 text-white">
+    <section className="mt-15 flex w-full flex-col gap-6 text-white px-8">
       <h2 className="text-3xl font-bold">My Projects</h2>
-      <div className="flex flex-wrap text-xl gap-4">
+      <div className="flex flex-wrap text-xl max-w-200">
         <p>
           Here are some of the projects I&apos;ve worked on, showcasing my skills and
           experience in various technologies.

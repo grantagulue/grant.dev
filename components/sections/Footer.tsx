@@ -15,7 +15,7 @@ const Footer = () => {
     },
   ];
   return (
-    <footer className="mx-auto mt-15 flex w-full max-w-7xl flex-col items-center justify-center gap-4 border-t border-[#7b7b7b] px-6 pb-3 text-white">
+    <footer className="mx-auto mt-15 flex w-full max-w-[1150px] flex-col items-center justify-center gap-4 border-t border-[#7b7b7b] px-8 pb-3 text-white xl:px-0">
       <div className="flex flex-wrap gap-4 py-6 font-semibold">
         {socials.map((social, index) => (
           <a

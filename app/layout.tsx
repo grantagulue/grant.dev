@@ -1,11 +1,14 @@
 import type { Metadata } from "next";
-import { Space_Grotesk } from "next/font/google";
-import CustomCursor from "@/components/shared/CustomCursor";
+import { Space_Grotesk, Fira_Code } from "next/font/google";
 import "./globals.css";
-
 
 const spaceGrotesk = Space_Grotesk({
   variable: "--font-space-grotesk",
+  subsets: ["latin"],
+});
+
+const firaCode = Fira_Code({
+  variable: "--font-fira-code",
   subsets: ["latin"],
 });
 
@@ -18,12 +21,9 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
       lang="en"
-      className={`${spaceGrotesk.variable} ${spaceGrotesk.variable} h-full antialiased`}
+      className={`${spaceGrotesk.variable} ${firaCode.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col">
-        {children}
-        <CustomCursor />
-      </body>
+      <body className="min-h-full flex flex-col">{children}</body>
     </html>
   );
 }

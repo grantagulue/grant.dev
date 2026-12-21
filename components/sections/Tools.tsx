@@ -38,22 +38,24 @@ const Tools = () => {
     { name: "Linux", icon: <FaLinux /> },
   ];
   return (
-    <section className="flex flex-col px-6 w-full mt-12 gap-4 text-white">
+    <section className="flex flex-col w-full mt-12 gap-4 text-white px-8">
       <h2 className="text-3xl font-bold">My Tools</h2>
-      <div className="flex flex-wrap gap-4 ">
-        <p className="text-xl">
+      <div className="flex flex-col gap-4 ">
+        <p className="text-xl max-w-175">
           My main stacks includes Typescript, Javascript, Python, Rust and Go.
           I've compiled a list of the relevant languages and tools I've either
           used in the past or continue to use, which you can find below.
         </p>
-        {tools.map((tool, index) => (
-          <div key={index} className="flex flex-row gap-2 items-center">
-            <div className="text-xl">{tool.icon}</div>
-            <h3 className="text-base text-[#d6d5d5] hover:text-[#a8a8a8] cursor-default transition-colors duration-500">
-              {tool.name}
-            </h3>
-          </div>
-        ))}
+        <div className="grid grid-cols-2 gap-4 sm:grid-cols-3 md:grid-cols-4">
+          {tools.map((tool, index) => (
+            <div key={index} className="flex flex-row gap-2 items-center">
+              <div className="text-xl">{tool.icon}</div>
+              <h3 className="text-base text-[#d6d5d5] hover:text-[#a8a8a8] cursor-default transition-colors duration-500">
+                {tool.name}
+              </h3>
+            </div>
+          ))}
+        </div>
       </div>
     </section>
   );

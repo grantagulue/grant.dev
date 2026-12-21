@@ -16,7 +16,8 @@ export const projects: Project[] = [
   },
   {
     title: "Sounds",
-    description: "Designed to sync with users' actual Spotify data in real-time", 
+    description:
+      "Designed to sync with users' actual Spotify data in real-time",
     image: "/projects/spotify.png",
     href: "https://example.com",
   },
@@ -33,10 +34,10 @@ export default function ProjectCard({
       href={href}
       target="_blank"
       rel="noreferrer"
-      className="group block w-full outline-none md:even:mt-20"
+      className="group block w-120 outline-none md:even:mt-20"
     >
       <div
-        className="relative aspect-[16/10] overflow-hidden bg-white p-1
+        className="relative aspect-16/10 overflow-hidden bg-white p-1
                    shadow-[14px_14px_0_#4fc3d9]"
       >
         <div className="relative h-full w-full overflow-hidden">
@@ -50,13 +51,13 @@ export default function ProjectCard({
 
           <div
             className="absolute inset-0 flex translate-y-full items-center justify-center
-                       bg-black/60 transition-transform duration-300 ease-out
+                       bg-black/60 transition-transform duration-600 ease-out
                        group-hover:translate-y-0 group-focus-visible:translate-y-0"
           >
             <span
-              className="border border-white px-6 py-3 text-xl font-medium text-white
+              className="border border-white px-3 py-2 text-lg font-medium text-white
                          transition-colors duration-200
-                         hover:bg-white hover:text-black"
+                         bg-black"
             >
               Visit Site
             </span>
@@ -64,8 +65,8 @@ export default function ProjectCard({
         </div>
       </div>
 
-      <h3 className="mt-8 text-2xl font-medium md:text-3xl">{title}</h3>
-      <p className="mt-2 max-w-[14em] text-base text-slate-400 md:text-xl">
+      <h3 className="mt-8 text-2xl font-medium md:text-2xl">{title}</h3>
+      <p className="mt-2 max-w-[24em] text-base text-slate-400 md:text-xl">
         {description}
       </p>
     </a>

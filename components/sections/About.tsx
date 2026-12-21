@@ -1,6 +1,6 @@
 const About = () => {
   return (
-    <section className="flex flex-col px-6 w-full mt-12 gap-4 text-white">
+    <section className="flex flex-col w-full mt-12 gap-4 text-white px-8 max-w-[850px]">
       <h1 className="text-2xl font-bold">
         Do you have a project in mind? Let's talk.
       </h1>

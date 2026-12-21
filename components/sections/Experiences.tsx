@@ -9,18 +9,15 @@ const Experiences = () => {
     {
       title: "Frontend Developer",
       company: "Intermen",
-      description:
-        `Built responsive user interfaces and collaborated with designers.
+      description: `Built responsive user interfaces and collaborated with designers.
         • Implemented new features and optimized existing ones for performance and usability.
         • Worked closely with backend developers to integrate APIs and ensure seamless data flow.`,
     },
   ];
   return (
-    <>
-      <h2 className="mb-6 mt-12 px-6 text-3xl font-bold text-white">
-        Experiences
-      </h2>
-      <section className="flex w-full flex-col gap-4 px-6 md:flex-row">
+    <section className="flex w-full flex-col gap-4 px-8">
+      <h2 className="mb-6 mt-12 text-3xl font-bold text-white">Experiences</h2>
+      <section className="flex w-full flex-col gap-4 md:flex-row">
         {experiences.map((exp, index) => (
           <div
             key={index}
@@ -28,13 +25,11 @@ const Experiences = () => {
           >
             <h3 className="text-lg">{exp.title}</h3>
             <p className="text-xl text-[#4dc5da] font-medium">{exp.company}</p>
-            <p className="text-base text-[#808080] mt-2">
-              {exp.description}
-            </p>
+            <p className="text-base text-[#808080] mt-2">{exp.description}</p>
           </div>
         ))}
       </section>
-    </>
+    </section>
   );
 };
 
