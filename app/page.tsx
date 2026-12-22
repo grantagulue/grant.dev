@@ -10,7 +10,7 @@ const Home = () => {
   return (
     <>
       <Navbar />
-      <main className="mx-auto w-full max-w-300 px-6 xl:px-0">
+      <main className="mx-auto w-full max-w-300 px-4 sm:px-6 xl:px-0">
         <Hero />
         <Tools />
         <Projects />

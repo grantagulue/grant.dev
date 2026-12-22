@@ -34,7 +34,7 @@ export default function ProjectCard({
       href={href}
       target="_blank"
       rel="noreferrer"
-      className="group block w-120 outline-none md:even:mt-20"
+      className="group block w-full min-w-0 outline-none md:even:mt-20"
     >
       <div
         className="relative aspect-16/10 overflow-hidden bg-white p-1
