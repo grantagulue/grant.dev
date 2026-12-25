@@ -9,17 +9,18 @@ export type Project = {
 
 export const projects: Project[] = [
   {
-    title: "Easytipster",
-    description: "Football betting tips and predictions platform",
-    image: "/projects/easytipster.png",
-    href: "https://example.com",
+    title: "Movie TMDB",
+    description:
+      "A platform that allows users to stream movies and TV shows for free",
+    image: "/projects/movie.png",
+    href: "https://movie-tmdb-wheat.vercel.app/",
   },
   {
     title: "Sounds",
     description:
       "Designed to sync with users' actual Spotify data in real-time",
     image: "/projects/spotify.png",
-    href: "https://example.com",
+    href: "https://sounds.vercel.app/",
   },
 ];
 
