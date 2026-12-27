@@ -5,7 +5,7 @@ const Hero = () => {
     <>
       <section className="mt-45 text-white px-8">
         {" "}
-        <div className="flex w-full flex-col items-center justify-between gap-8 bg-[#0b0f14] text-white md:flex-row">
+        <div className="flex w-full flex-col items-center justify-between gap-8 text-white md:flex-row">
           <div>
             <h1 className="mb-4 font-mono text-4xl font-semibold sm:text-5xl">
               {" "}

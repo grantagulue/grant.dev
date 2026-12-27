@@ -23,7 +23,7 @@ const Experiences = () => {
             key={index}
             className="h-fit w-full border-8 border-[#4dc5da] bg-white px-3 py-4 md:w-1/2"
           >
-            <h3 className="text-lg">{exp.title}</h3>
+            <h3 className="text-lg text-black">{exp.title}</h3>
             <p className="text-xl text-[#4dc5da] font-medium">{exp.company}</p>
             <p className="text-base text-[#808080] mt-2">{exp.description}</p>
           </div>
