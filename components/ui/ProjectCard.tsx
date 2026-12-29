@@ -9,18 +9,18 @@ export type Project = {
 
 export const projects: Project[] = [
   {
-    title: "Movie TMDB",
+    title: "Films Box",
     description:
       "A platform that allows users to stream movies and TV shows for free",
     image: "/projects/movie.png",
-    href: "https://movie-tmdb-wheat.vercel.app/",
+    href: "https://filmsbox.vercel.app",
   },
   {
-    title: "Sounds",
+    title: "Soundcle",
     description:
       "Designed to sync with users' actual Spotify data in real-time",
     image: "/projects/spotify.png",
-    href: "https://sounds.vercel.app/",
+    href: "https://spotifyclee.vercel.app/",
   },
 ];
 
