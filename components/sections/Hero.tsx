@@ -11,14 +11,16 @@ const Hero = () => {
               {" "}
               Hi, I&apos;m <span className="text-[#4dc5da]">Grant</span>
             </h1>
-            <p className="text-2xl">I&apos;m a software engineer based in Nigeria.</p>
+            <p className="text-2xl">
+              I&apos;m a software engineer based in Nigeria.
+            </p>
           </div>
           <div className="shrink-0">
             <Image
-              src="/avatar.jpg"
+              src="/avatar.png"
               alt="Grant"
-              width={220}
-              height={220}
+              width={300}
+              height={300}
               className="h-auto w-44 rounded-full object-cover sm:w-52"
             />
           </div>
@@ -28,8 +30,8 @@ const Hero = () => {
             Over <span className="text-[#4dc5da]">the years</span>
           </p>{" "}
           <p>
-            I&apos;ve frequently engaged in experimentation and bringing to life my
-            random imaginations. Regrettably, many of these endeavors remain
+            I&apos;ve frequently engaged in experimentation and bringing to life
+            my random imaginations. Regrettably, many of these endeavors remain
             concealed within my private GitHub, with some ultimately evolving
             into unsuccessful projects.
           </p>
