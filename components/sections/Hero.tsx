@@ -23,7 +23,7 @@ const Hero = () => {
             />
           </div>
         </div>
-        <div className="mx-auto mt-8 flex w-full max-w-175 flex-col justify-center gap-2 text-center text-xl">
+        <div className="mx-auto mt-8 flex max-w-160 flex-col justify-center text-center text-xl">
           <p className="text-3xl font-semibold mt-4">
             Over <span className="text-[#4dc5da]">the years</span>
           </p>{" "}
