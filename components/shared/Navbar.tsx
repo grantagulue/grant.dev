@@ -3,7 +3,7 @@ import Link from "next/link";
 const Navbar = () => {
   return (
     <>
-      <header className="fixed top-0 left-0 z-50 w-full bg-black">
+      <header className="fixed top-0 left-0 z-50 w-full bg-[#0b0f14]">
         <nav className="bg-[#22c55e] text-white py-1.5 flex items-center justify-center">
           {" "}
           <span>Open to work</span>{" "}
